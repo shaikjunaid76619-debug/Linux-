@@ -1,0 +1,64 @@
+Step-by-Step Linux Tutorial1. Navigate and Create Directory- Open terminal: Ctrl + Alt + T
+- Create a project directory: mkdir mylinuxproject
+- Navigate to directory: cd mylinuxproject
+
+2. File Operations- Create a file: touch app.py
+- Edit file (use nano/vim): nano app.py
+- Add the Python code, save (Ctrl + O), and exit (Ctrl + X)
+- View file contents: cat app.py
+
+3. Directory Listing and Permissions- List files: ls
+- List with details: ls -l
+- Change permissions: chmod +x app.py (make it executable)
+- Check permissions: ls -l
+
+4. Process Management- Run Python script: python3 app.py
+- Check running processes: ps aux | grep python
+- Kill a process (if needed): kill <PID>
+
+5. File Management- Copy file: cp app.py app_backup.py
+- Move/rename file: mv app_backup.py backup/app_backup.py
+- Remove file: rm backup/app_backup.py
+- Remove directory: rm -r backup
+
+6. User and Group Management- Check current user: whoami
+- Check groups: groups
+- Switch user (if needed): sudo su - <username>
+
+7. Networking- Check IP: hostname -I
+- Ping a website: ping google.com
+- Transfer file via SCP: scp app.py user@remote:/path
+
+8. Git Setup and Push to GitHub- Install Git: sudo apt install git
+- Configure Git:
+
+bash
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+
+- Initialize Git: git init
+- Add and commit:
+
+bash
+git add app.py
+git commit -m "Initial commit"
+
+- Create GitHub repo, add remote, push:
+
+bash
+git remote add origin https://github.com/username/mylinuxproject.git
+git push -u origin main
+
+
+9. Pull Changes- Make a change on GitHub (e.g., add README.md)
+- Pull changes: git pull
+
+10. Archive and Compression- Compress files: tar -czf myproject.tar.gz app.py
+- Extract: tar -xzf myproject.tar.gz
+
+11. Logs and Monitoring- Check system logs: dmesg
+- Monitor processes: top or htop
+
+Major Linux Commands Covered- mkdir, cd, touch, nano, cat, ls, chmod, ps, kill
+- cp, mv, rm, whoami, groups, ping, scp
+- git basics, tar, dmesg, top
